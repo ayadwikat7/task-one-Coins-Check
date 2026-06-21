@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="task1.BLL/task1.BLL.csproj" />
+  <Project Path="task1.DAL/task1.DAL.csproj" />
+  <Project Path="task1/task1.PL.csproj" />
+</Solution>

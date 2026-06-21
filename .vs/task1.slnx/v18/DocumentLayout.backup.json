@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\sabitu\\source\\repos\\task1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{215CCF6E-9909-4285-BCCC-E87100A637F7}|task1\\task1.PL.csproj|c:\\users\\sabitu\\source\\repos\\task1\\task1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{215CCF6E-9909-4285-BCCC-E87100A637F7}|task1\\task1.PL.csproj|solutionrelative:task1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{215CCF6E-9909-4285-BCCC-E87100A637F7}|task1\\task1.PL.csproj|c:\\users\\sabitu\\source\\repos\\task1\\task1\\controllers\\coinscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{215CCF6E-9909-4285-BCCC-E87100A637F7}|task1\\task1.PL.csproj|solutionrelative:task1\\controllers\\coinscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5987A822-AD48-4736-BFBC-451EDE74A25D}|task1.BLL\\task1.BLL.csproj|c:\\users\\sabitu\\source\\repos\\task1\\task1.bll\\service\\coinservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5987A822-AD48-4736-BFBC-451EDE74A25D}|task1.BLL\\task1.BLL.csproj|solutionrelative:task1.bll\\service\\coinservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 142,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\sabitu\\source\\repos\\task1\\task1\\Program.cs",
+              "RelativeDocumentMoniker": "task1\\Program.cs",
+              "ToolTip": "C:\\Users\\sabitu\\source\\repos\\task1\\task1\\Program.cs*",
+              "RelativeToolTip": "task1\\Program.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-21T19:09:26.488Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CoinsController.cs",
+              "DocumentMoniker": "C:\\Users\\sabitu\\source\\repos\\task1\\task1\\Controllers\\CoinsController.cs",
+              "RelativeDocumentMoniker": "task1\\Controllers\\CoinsController.cs",
+              "ToolTip": "C:\\Users\\sabitu\\source\\repos\\task1\\task1\\Controllers\\CoinsController.cs",
+              "RelativeToolTip": "task1\\Controllers\\CoinsController.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAuwBwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-21T19:08:42.605Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CoinService.cs",
+              "DocumentMoniker": "C:\\Users\\sabitu\\source\\repos\\task1\\task1.BLL\\Service\\CoinService.cs",
+              "RelativeDocumentMoniker": "task1.BLL\\Service\\CoinService.cs",
+              "ToolTip": "C:\\Users\\sabitu\\source\\repos\\task1\\task1.BLL\\Service\\CoinService.cs",
+              "RelativeToolTip": "task1.BLL\\Service\\CoinService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-21T19:07:59.604Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

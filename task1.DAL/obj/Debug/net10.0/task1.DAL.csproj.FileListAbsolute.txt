@@ -1,0 +1,11 @@
+C:\Users\sabitu\source\repos\task1\task1.DAL\bin\Debug\net10.0\task1.DAL.deps.json
+C:\Users\sabitu\source\repos\task1\task1.DAL\bin\Debug\net10.0\task1.DAL.dll
+C:\Users\sabitu\source\repos\task1\task1.DAL\bin\Debug\net10.0\task1.DAL.pdb
+C:\Users\sabitu\source\repos\task1\task1.DAL\obj\Debug\net10.0\task1.DAL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sabitu\source\repos\task1\task1.DAL\obj\Debug\net10.0\task1.DAL.AssemblyInfoInputs.cache
+C:\Users\sabitu\source\repos\task1\task1.DAL\obj\Debug\net10.0\task1.DAL.AssemblyInfo.cs
+C:\Users\sabitu\source\repos\task1\task1.DAL\obj\Debug\net10.0\task1.DAL.csproj.CoreCompileInputs.cache
+C:\Users\sabitu\source\repos\task1\task1.DAL\obj\Debug\net10.0\task1.DAL.dll
+C:\Users\sabitu\source\repos\task1\task1.DAL\obj\Debug\net10.0\refint\task1.DAL.dll
+C:\Users\sabitu\source\repos\task1\task1.DAL\obj\Debug\net10.0\task1.DAL.pdb
+C:\Users\sabitu\source\repos\task1\task1.DAL\obj\Debug\net10.0\ref\task1.DAL.dll
